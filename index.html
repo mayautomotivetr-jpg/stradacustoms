@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strada Customs | PPF, Car Wrapping & Automotive Styling Vlaardingen</title>
+  <meta name="description" content="Strada Customs in Vlaardingen: Specialist in Paint Protection Film (PPF), Car Wrapping, Custom Bodykits, Chrome Delete en Ramen Blinderen. Ook op locatie." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Orbitron', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              red: '#E11D48',
+              dark: '#09090B',
+              card: '#121216',
+              border: '#27272A'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #09090B;
+      color: #F4F4F5;
+    }
+    .hero-bg {
+      background: radial-gradient(circle at 75% 30%, rgba(225, 29, 72, 0.16) 0%, rgba(9, 9, 11, 0.96) 55%),
+                  linear-gradient(180deg, #09090B 0%, #111115 100%);
+    }
+    .carbon-grid {
+      background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-rose-600 selection:text-white">
+
+  <!-- NAVIGATIE -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-zinc-950/90 backdrop-blur-md border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- CUSTOM LOGO STRADA CUSTOMS -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="relative flex items-center justify-center w-11 h-11 rounded-lg bg-zinc-900 border border-zinc-700 group-hover:border-rose-500 transition">
+          <svg class="w-8 h-8" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 42C16 26 32 18 56 18L48 25C32 25 22 30 16 42H8Z" fill="#E11D48"/>
+            <path d="M18 46H46L52 38H24L18 46Z" fill="#FFFFFF"/>
+            <path d="M12 34H38L42 29H16L12 34Z" fill="#A1A1AA"/>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display font-extrabold text-xl tracking-wider text-white leading-none">
+            STRADA <span class="text-rose-600">CUSTOMS</span>
+          </span>
+          <span class="text-[10px] uppercase tracking-[0.28em] text-zinc-400 mt-1">
+            Automotive Styling &amp; PPF
+          </span>
+        </div>
+      </a>
+
+      <!-- DESKTOP MENU -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+        <a href="#diensten" class="hover:text-white transition">Diensten</a>
+        <a href="#werkwijze" class="hover:text-white transition">Waarom Strada</a>
+        <a href="#locatie" class="hover:text-white transition">Vlaardingen &amp; Op Locatie</a>
+        <a href="#offerte" class="px-5 py-2.5 rounded-lg bg-rose-600 hover:bg-rose-500 text-white font-semibold transition shadow-lg shadow-rose-600/20">
+          Offerte Aanvragen
+        </a>
+      </nav>
+
+      <!-- MOBIELE MENU KNOP -->
+      <button id="menuBtn" aria-label="Menu openen" aria-controls="mobileMenu" aria-expanded="false" class="md:hidden p-2 rounded-lg text-zinc-300 hover:text-white hover:bg-zinc-900">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- MOBIEL DROPDOWN MENU -->
+    <div id="mobileMenu" class="hidden md:hidden bg-zinc-950 border-b border-zinc-800 px-4 pt-2 pb-6 space-y-3">
+      <a href="#diensten" class="block py-2 text-zinc-300 hover:text-white">Diensten</a>
+      <a href="#werkwijze" class="block py-2 text-zinc-300 hover:text-white">Waarom Strada</a>
+      <a href="#locatie" class="block py-2 text-zinc-300 hover:text-white">Vlaardingen &amp; Op Locatie</a>
+      <a href="#offerte" class="block w-full text-center py-3 rounded-lg bg-rose-600 text-white font-semibold">Offerte Aanvragen</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTIE -->
+  <section class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 hero-bg carbon-grid overflow-hidden border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/90 border border-zinc-700/80 text-xs font-medium text-zinc-300 mb-6">
+          <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span>
+          Vlaardingen &bull; Ook mobiele service op locatie
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.1]">
+          MAXIMALE BESCHERMING. <br />
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 to-rose-300">
+            EXCLUSIEVE UITSTRALING.
+          </span>
+        </h1>
+
+        <p class="mt-6 text-lg sm:text-xl text-zinc-400 leading-relaxed max-w-2xl">
+          Bij <strong class="text-white">Strada Customs</strong> tillen we jouw auto naar het hoogste niveau. Van handgesneden <strong class="text-zinc-200">Paint Protection Film (PPF)</strong> en <strong class="text-zinc-200">Car Wrapping</strong> tot custom bodykits, chrome delete en ramen blinderen.
+        </p>
+
+        <div class="mt-10 flex flex-col sm:flex-row gap-4">
+          <a href="#offerte" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-base transition shadow-xl shadow-rose-600/25">
+            Direct Prijsopgave Aanvragen
+            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+          <a href="#diensten" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-200 font-semibold text-base transition">
+            Bekijk Onze Diensten
+          </a>
+        </div>
+
+        <!-- USP BALK -->
+        <div class="mt-14 pt-8 border-t border-zinc-800/80 grid grid-cols-2 sm:grid-cols-3 gap-6">
+          <div>
+            <p class="font-display text-2xl font-bold text-white">100% Maatwerk</p>
+            <p class="text-sm text-zinc-400 mt-1">Strakke afwerking zonder zichtbare randen</p>
+          </div>
+          <div>
+            <p class="font-display text-2xl font-bold text-white">A-Merk Folies</p>
+            <p class="text-sm text-zinc-400 mt-1">Zelfhelende PPF &amp; duurzame vinyl wraps</p>
+          </div>
+          <div class="col-span-2 sm:col-span-1">
+            <p class="font-display text-2xl font-bold text-rose-500">Op Locatie</p>
+            <p class="text-sm text-zinc-400 mt-1">Werkplaats in Vlaardingen of bij jou voor de deur</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIENSTEN SECTIE -->
+  <section id="diensten" class="py-24 bg-zinc-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <span class="text-rose-500 font-display text-xs font-bold uppercase tracking-[0.25em]">Specialisaties</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">Onze Automotive Diensten</h2>
+        <p class="text-zinc-400 mt-3">Vakmanschap tot in het kleinste detail voor zowel dagelijkse auto's als sportwagens en bedrijfswagens.</p>
+      </div>
+
+      <div class="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-7 rounded-2xl bg-zinc-900/70 border border-zinc-800 hover:border-rose-500/60 transition group">
+          <div class="w-12 h-12 rounded-xl bg-rose-600/15 border border-rose-500/30 flex items-center justify-center text-rose-500 mb-6 group-hover:bg-rose-600 group-hover:text-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white">Paint Protection Film (PPF)</h3>
+          <p class="text-zinc-400 text-sm mt-3 leading-relaxed">Onzichtbare, zelfhelende lakbeschermingsfolie tegen steenslag, krassen en weersinvloeden. Verkrijgbaar in hoogglans of satin mat.</p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-zinc-900/70 border border-zinc-800 hover:border-rose-500/60 transition group">
+          <div class="w-12 h-12 rounded-xl bg-rose-600/15 border border-rose-500/30 flex items-center justify-center text-rose-500 mb-6 group-hover:bg-rose-600 group-hover:text-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white">Car Wrapping</h3>
+          <p class="text-zinc-400 text-sm mt-3 leading-relaxed">Geef je voertuig een compleet nieuwe kleur of finish (gloss, satin, matte of metallic) zonder de originele lak aan te tasten.</p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-zinc-900/70 border border-zinc-800 hover:border-rose-500/60 transition group">
+          <div class="w-12 h-12 rounded-xl bg-rose-600/15 border border-rose-500/30 flex items-center justify-center text-rose-500 mb-6 group-hover:bg-rose-600 group-hover:text-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white">Custom Bodykits &amp; Styling</h3>
+          <p class="text-zinc-400 text-sm mt-3 leading-relaxed">Professionele montage van frontlippen, diffusers, spoilers, side skirts en grilles voor een agressieve en sportieve OEM+ look.</p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-zinc-900/70 border border-zinc-800 hover:border-rose-500/60 transition group">
+          <div class="w-12 h-12 rounded-xl bg-rose-600/15 border border-rose-500/30 flex items-center justify-center text-rose-500 mb-6 group-hover:bg-rose-600 group-hover:text-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white">Chrome Delete</h3>
+          <p class="text-zinc-400 text-sm mt-3 leading-relaxed">Vervang chroomlijsten, raamomlijstingen, dakrails en emblemen door strak hoogglans zwart of satijnzwart voor een moderne uitstraling.</p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-zinc-900/70 border border-zinc-800 hover:border-rose-500/60 transition group">
+          <div class="w-12 h-12 rounded-xl bg-rose-600/15 border border-rose-500/30 flex items-center justify-center text-rose-500 mb-6 group-hover:bg-rose-600 group-hover:text-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white">Ramen Blinderen</h3>
+          <p class="text-zinc-400 text-sm mt-3 leading-relaxed">Hoogwaardige zonwerende raamfolie voor meer privacy, warmtewering en UV-bescherming — volledig volgens de wettelijke richtlijnen.</p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-zinc-900/70 border border-zinc-800 hover:border-rose-500/60 transition group">
+          <div class="w-12 h-12 rounded-xl bg-rose-600/15 border border-rose-500/30 flex items-center justify-center text-rose-500 mb-6 group-hover:bg-rose-600 group-hover:text-white transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white">Service op Locatie</h3>
+          <p class="text-zinc-400 text-sm mt-3 leading-relaxed">Geen tijd om langs te komen? Veel van onze diensten voeren wij op afspraak ook bij jou thuis of op de zaak uit (mits overdekt).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WERKWIJZE & LOCATIE -->
+  <section id="werkwijze" class="py-20 bg-zinc-900/40 border-y border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="text-rose-500 font-display text-xs font-bold uppercase tracking-[0.25em]">Kwaliteit &amp; Precisie</span>
+        <h2 class="font-display text-3xl font-bold text-white mt-2">Waarom kiezen voor Strada Customs?</h2>
+        <p class="text-zinc-400 mt-4 leading-relaxed">Een strak resultaat valt of staat met voorbereiding en oog voor detail. Wij werken niet met haastwerk, maar demonteren waar nodig sierlijsten en onderdelen zodat folies netjes om de randen worden gevouwen.</p>
+
+        <ul class="mt-8 space-y-4">
+          <li class="flex items-start gap-3"><span class="mt-1 w-5 h-5 rounded-full bg-rose-600/20 text-rose-500 flex items-center justify-center text-xs font-bold">&#10003;</span><span class="text-zinc-300"><strong class="text-white">Handgesneden maatwerk:</strong> Geen kieren of blootliggende randen bij PPF en wraps.</span></li>
+          <li class="flex items-start gap-3"><span class="mt-1 w-5 h-5 rounded-full bg-rose-600/20 text-rose-500 flex items-center justify-center text-xs font-bold">&#10003;</span><span class="text-zinc-300"><strong class="text-white">Grondige lakvoorbereiding:</strong> Kleien, ontvetten en polijsten vóór elke applicatie.</span></li>
+          <li class="flex items-start gap-3"><span class="mt-1 w-5 h-5 rounded-full bg-rose-600/20 text-rose-500 flex items-center justify-center text-xs font-bold">&#10003;</span><span class="text-zinc-300"><strong class="text-white">Snelle communicatie:</strong> Binnen enkele uren een heldere prijsopgave via WhatsApp of e-mail.</span></li>
+        </ul>
+      </div>
+
+      <div id="locatie" class="p-8 rounded-2xl bg-zinc-950 border border-zinc-800">
+        <h3 class="font-display text-xl font-bold text-white">Vestiging &amp; Werkgebied</h3>
+        <p class="text-zinc-400 text-sm mt-2">Gevestigd in Vlaardingen (regio Rotterdam) en actief door heel Zuid-Holland en omgeving.</p>
+
+        <div class="mt-6 space-y-4 text-sm">
+          <div class="flex justify-between py-3 border-b border-zinc-800/80"><span class="text-zinc-400">Locatie</span><span class="text-white font-medium">Vlaardingen, Nederland</span></div>
+          <div class="flex justify-between py-3 border-b border-zinc-800/80"><span class="text-zinc-400">Website</span><span class="text-white font-medium">stradacustoms.nl</span></div>
+          <div class="flex justify-between py-3 border-b border-zinc-800/80"><span class="text-zinc-400">Mobiele service</span><span class="text-rose-400 font-medium">Beschikbaar op aanvraag</span></div>
+          <div class="flex justify-between py-3"><span class="text-zinc-400">Openingstijden</span><span class="text-white font-medium">Ma - Za: Op afspraak</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERTE / CONTACT FORMULIER -->
+  <section id="offerte" class="py-24 bg-zinc-950">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <span class="text-rose-500 font-display text-xs font-bold uppercase tracking-[0.25em]">Contact</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">Vraag een Vrijblijvende Offerte Aan</h2>
+        <p class="text-zinc-400 mt-3">Vul je autogegevens en gewenste dienst in. Je aanvraag opent kant-en-klaar in WhatsApp.</p>
+      </div>
+
+      <form id="quoteForm" class="mt-12 p-8 rounded-2xl bg-zinc-900/80 border border-zinc-800 space-y-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label for="naam" class="block text-sm font-medium text-zinc-300 mb-2">Jouw Naam *</label>
+            <input type="text" id="naam" required placeholder="Bijv. Jan de Vries" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-rose-500" />
+          </div>
+          <div>
+            <label for="auto" class="block text-sm font-medium text-zinc-300 mb-2">Merk, Model &amp; Bouwjaar *</label>
+            <input type="text" id="auto" required placeholder="Bijv. Mercedes GLC 2024" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-rose-500" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label for="dienst" class="block text-sm font-medium text-zinc-300 mb-2">Gewenste Dienst *</label>
+            <select id="dienst" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-700 text-white focus:outline-none focus:border-rose-500">
+              <option value="Paint Protection Film (PPF)">Paint Protection Film (PPF)</option>
+              <option value="Volledige Car Wrap">Volledige Car Wrap</option>
+              <option value="Chrome Delete">Chrome Delete</option>
+              <option value="Custom Bodykit Montage">Custom Bodykit Montage</option>
+              <option value="Ramen Blinderen">Ramen Blinderen</option>
+              <option value="Combinatie / Overig">Combinatie / Overig</option>
+            </select>
+          </div>
+          <div>
+            <label for="locatieKeuze" class="block text-sm font-medium text-zinc-300 mb-2">Voorkeur Locatie</label>
+            <select id="locatieKeuze" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-700 text-white focus:outline-none focus:border-rose-500">
+              <option value="Werkplaats Vlaardingen">Werkplaats Vlaardingen</option>
+              <option value="Op mijn eigen locatie">Op mijn eigen locatie</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="opmerking" class="block text-sm font-medium text-zinc-300 mb-2">Extra wensen of kleurvoorkeur</label>
+          <textarea id="opmerking" rows="3" placeholder="Vertel kort wat je wilt laten aanpassen..." class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:border-rose-500"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-4 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-base transition shadow-lg shadow-rose-600/25 flex items-center justify-center gap-2">
+          <span>Verstuur Aanvraag via WhatsApp</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 bg-zinc-950 border-t border-zinc-800/80 text-sm text-zinc-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2"><span class="font-display font-bold text-white">STRADA <span class="text-rose-600">CUSTOMS</span></span><span>&bull; Vlaardingen</span></div>
+      <p>&copy; <span id="year"></span> Strada Customs. Alle rechten voorbehouden.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+      e.preventEvent ? e.preventEvent() : e.preventDefault();
+
+      const whatsappNummer = '31600000000';
+      const naam = document.getElementById('naam').value.trim();
+      const auto = document.getElementById('auto').value.trim();
+      const dienst = document.getElementById('dienst').value;
+      const locatie = document.getElementById('locatieKeuze').value;
+      const opmerking = document.getElementById('opmerking').value.trim();
+
+      const bericht = `Hallo Strada Customs! Ik wil graag een offerte aanvragen.%0A%0A` +
+        `*Naam:* ${encodeURIComponent(naam)}%0A` +
+        `*Auto:* ${encodeURIComponent(auto)}%0A` +
+        `*Dienst:* ${encodeURIComponent(dienst)}%0A` +
+        `*Locatie:* ${encodeURIComponent(locatie)}%0A` +
+        (opmerking ? `*Wensen:* ${encodeURIComponent(opmerking)}` : '');
+
+      window.open(`https://wa.me/${whatsappNummer}?text=${bericht}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
